@@ -1,0 +1,55 @@
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: royalblue;
+}
+fieldset{
+    height: 400px;
+    width: 40%;
+    border-radius: 8px;
+    background-color: white;
+}
+legend{
+    background-color: white;
+}
+label{
+    background-color: white;
+    margin-top: 20px;
+    font-size: 30px;
+}
+input{
+    background-color: white;
+    margin-top: 20px;
+    height: 50px;
+
+} */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: royalblue;
+}
+#details{
+    background-color: white;
+    height: 400px;
+    width: 30%;
+    margin-left: 35%;
+    margin-top: 100px;
+    /* text-align: center; */
+    border-radius: 8px;
+}
+h1{
+    background-color: white;
+    border-radius: 8px 8px 0px 0px;
+    text-align: center;
+}
+input{
+    background-color: white;
+    margin-top: 10px;
+    font-size: 20px;
+}
+label{
+    background-color: white;
+    font-size: 22px;
+}

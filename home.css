@@ -1,0 +1,140 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    height: 72px;
+    width: 70%;
+    border: 1px solid grey;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 23px;
+    gap: 15px;
+    padding: 28px;
+    border-radius: 35px;
+}
+
+nav #navigation_option{
+    flex-basis: 25%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#navigation_option a{
+    text-decoration: none;
+    color: rgb(78,75,75);
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 5px;
+}
+#search_box{
+    width: 300px;
+}
+
+nav #logo>h1{
+    font-size: 30px;
+    font-weight: 700;
+}
+nav #logo>h1::first-letter{
+    color: royalblue;
+    font-size: 35px;
+}
+#search_box{
+    width: 300px;
+    height: 42px;
+    border: 1px solid grey;
+    display: flex;
+    border-radius: 25px;
+}
+#search_box input{
+    height: 100%;
+    width: 258px;
+    border: none;
+    outline: none;
+    padding-left: 20px;
+    border-radius: 25px;
+    font-size: 20px;
+}
+#search_box #search_logo{
+    height: 42px;
+    width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    border-radius: 0 25px 25px 0;
+    color: white;
+    font-size: 18px;
+}
+a::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: blue;
+    transition: width 0.5s ease;
+}
+a:hover::after{
+    width: 100%;
+}
+#navigation_option a:hover{
+    color: blue;
+}
+#search_box:focus-within{
+    box-shadow: 0px 0px 10px rgb(108, 101, 185);
+}
+#cart:hover{
+    transition: all 0.3s linear;
+    color: blue;
+}
+#productContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    background-color: royalblue;
+}
+h3{
+    color: white;
+    font-size: 22px;
+}
+h2{
+    /* background-color: green; */
+    font-size: 15px;
+}
+#image{
+    background-color: white;
+    border-radius: 8px;
+    margin: 10px;
+    margin-top: 20px;
+}
+#image:hover{ 
+    height: 350px;
+    width: 350px;
+}
+
+
+#rating_price,#stock_details{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 10px;
+}
+#rating{
+    color: palevioletred;
+    background-color: green;
+    border-radius: 5px;
+}
+button{
+    background-color: red;
+    border-radius: 5px;
+    height: 20px;
+    width: 70px;
+}

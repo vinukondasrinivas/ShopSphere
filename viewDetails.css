@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+main{
+    /* background-color: blanchedalmond; */
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+#main2{
+    height: auto;
+    width: 30%;
+    margin-left: 50px;
+    margin-top: 80px;
+}
+img{
+    height: 400px;
+    width: 400px;
+}
+p{
+    margin-top: 20px;
+}
+button{
+    margin-top: 10px;
+    margin-left: 5px;
+    height: 30px;
+    width: auto;
+    padding: 5px;
+    color: white;
+    border-radius: 5px;
+}
+#addToCart{
+    background-color: blue;
+}
+#backToHome{
+    background-color: red;
+}
+h5{
+    color: red;
+    margin-top: 20px;
+}
+b{
+    color: black;
+}
+#review{
+    width: 100%;
+}
